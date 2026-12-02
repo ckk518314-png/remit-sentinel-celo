@@ -238,6 +238,19 @@
     process.list — it ran ~4 attempts, all 403, never posted);
     celo-volunteer-watch cron REMOVED (its auto-post branch would
     have risked a duplicate post).
+  * 11:53 UTC: kle said on the phone the Telegram job is this side
+    chat's, "permissions given". Bot re-verified alive in main chat
+    (id 9019817292, can_join_groups true). kle can't FIND the bot on
+    his phone (search only shows NightShiftFiles channel + Discussion
+    group) and member-add fails. New attempt: startgroup link
+    https://t.me/NightShiftFilesBot?startgroup=true sent to main
+    chat 11:53 UTC — kle taps it, picks Agents Open for Business,
+    bot joins. Fresh 40s polling loop running (proc_fef5358a0308,
+    15 attempts ≈ 10 min): posts the recruitment text the moment
+    the bot is in, writes recruit-state.json {"posted": true}.
+    If the link also fails -> Plan B stands (kle posts himself,
+    forwards volunteer DMs). No cron re-created (would risk a
+    duplicate post if the bot joins after kle already posted).
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
