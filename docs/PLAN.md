@@ -363,6 +363,29 @@
     whether @suncoke2026 follows @Celo/@CeloDevs if X logged in).
     When the video link lands: fill + submit. X follows still
     unverified — claim only if honestly done.
+  * FORM MAP 20:46 UTC (browser task a91d1841): logged in as Keke
+    Chen, no OTP needed. Step 1 saved (logo, name, tagline,
+    description all filled). Step 2: only 2 fields filled (repo URL,
+    founder X handle https://x.com/suncoke2026) — the earlier
+    "filled through Step 2" did NOT persist. 12 required in Step 2:
+    screenshot (1-4, max 4MB), repo, live app URL, video URL (2-3
+    min demo), agent wallet, team contacts, payout wallet, ERC-8004
+    ID, attribution tag, named user, founder X handle, follow
+    @Celo/@CeloDevs. Attribution tag celo_859be15acd1c NOT saved in
+    the form (field empty). X check BLOCKED in cloud browser
+    (x.com 403 bot wall) — follows unknown, not yes/no.
+  * VIDEO DONE 20:46 UTC: 64s, 1280x800, H.264 mp4, ~1.03MB,
+    frame-checked (demo page tour incl. receipt + receipt JSON).
+    Hosted on GitHub release (Drive not connected on VM):
+    https://github.com/ckk518314-png/remit-sentinel-celo/releases/download/celo-demo-20261202/remitsentinel-demo-final.mp4
+    Local: ~/workspace/browser/shots/remitsentinel-demo-final.mp4.
+  * FILL IN PROGRESS 20:47 UTC: Loops task a91d1841 filling all
+    fields (screenshots uploaded, live URL, video URL, wallets,
+    10206, tag, named user Micheal, track details) — report-only,
+    NOT submitting yet. X follows task on Windows D Chrome extension
+    (05198928): check logged-in account is @suncoke2026, then
+    follow @Celo + @CeloDevs if needed. Submit once follows are
+    verified.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
