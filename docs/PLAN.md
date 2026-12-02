@@ -251,6 +251,18 @@
     If the link also fails -> Plan B stands (kle posts himself,
     forwards volunteer DMs). No cron re-created (would risk a
     duplicate post if the bot joins after kle already posted).
+  * 11:56–12:02 UTC browser task (cloud, Telegram Web, logged in as
+    @ckk518314): bot add FAILED SILENTLY twice — search finds the
+    bot "夜班档案", confirm closes the panel with no error, but
+    member count stays 579, no "added" service message, bot not in
+    member list. Group likely restricts invites to admins.
+    KEY FINDING: kle HIMSELF already posted the recruitment message
+    in the group at 11:48 UTC (before the browser task), word-for-
+    word match, latest message in the group. Recruitment is LIVE.
+    Browser correctly posted NO duplicate. Polling loop killed
+    12:02 UTC (SIGTERM, verified dead; ~9 min, all 403, never
+    posted). NOW: waiting on volunteer DMs to kle @ckk518314; kle
+    forwards username + country + wallet address -> run $1 pay.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
