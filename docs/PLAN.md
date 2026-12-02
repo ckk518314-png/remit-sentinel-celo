@@ -293,10 +293,13 @@
     explains ~$1 cNGN test payment + README/dashboard task (~15 min).
     CONFIRMED sent 14:22 UTC (chat matched, exact text, outgoing
     with checkmark). Waiting on his address.
-  * 14:20 cron check: group 581 members (was 579); kle bumped the
-    recruitment post himself at 13:10 UTC; last activity "Lakshmil
-    joined" ~13:46. Post still 0 replies/reactions. Micheal's DM
-    recorded in volunteer-seen.json (volunteers_seen).
+  * 14:34 UTC Micheal replied: "when do you want us to start" +
+    "am a nigerian" — Nigeria CONFIRMED. Still no wallet address.
+    Follow-up reply sent via browser task f5512ee7, CONFIRMED
+    14:41 UTC (chat matched, profile shows Nigeria, exact text,
+    visible as sent): confirms him as the Nigerian volunteer, can
+    start right away, asks for the Celo wallet address (0x...).
+    Waiting on the address -> run the $1 cNGN pay immediately.
     Payment prep verified 14:21 UTC: wallet CELO 0.3286, USDT
     1.417424; Textile quote live (1 USDT -> ~1445.07 cNGN, fee 199).
     Pay command: node index.js pay --batch ../payroll.json (from
@@ -304,6 +307,7 @@
     payee, amountUsd 1, corridor cNGN, real job text), run the pay
     (kle pre-approved 10:36 UTC — no further approval needed), then
     report volunteer + tx hashes + screenshot to main chat.
+  * 14:40 cron check: Micheal replied in DM 14:34 CST — "when do you want us to start" / "am a nigerian". Country confirmed Nigeria; wallet address still not sent. Group quiet (581 members, no replies/reactions to 11:48 post or 13:10 follow-up). Reported to main chat; seen-state updated. Still waiting on his address before the $1 pay can run.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
