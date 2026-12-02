@@ -333,6 +333,19 @@
     docs/index.html regenerated with the receipt + new balances,
     pushed. CeloScan would not load in the headless browser (60s
     timeout x2); screenshot is of the demo page instead.
+  * Paid-confirmation DM to Micheal FAILED 15:36-16:08 UTC: browser
+    task f33cc779 tried 6 send methods (click Send, Enter,
+    Ctrl+Enter, native click, Send Without Sound, fresh tab) —
+    composer cleared each time but nothing reached Telegram, no
+    error, no duplicates; Telegram Web K blank. The two earlier
+    replies (14:22, 14:41) sent fine from the same browser, so this
+    is a new failure mode (session degradation or silent flood
+    control). Text sits unsent in tab t1's composer. Reported to
+    main chat: kle to send it himself from his phone or take over
+    the browser and press Send. Payment itself unaffected (verified
+    on-chain). Records corrected: earlier "DM sent" claims in
+    memory/groups/celo-agents.md + memory/people/micheal were
+    wrong and fixed.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
