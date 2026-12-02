@@ -215,9 +215,32 @@
     Pages from the repo (balances + receipts + CeloScan links,
     regenerated after the live run), same pattern as skyline-clutch.
     Do this after the live run so the page shows the real receipt.
-  * Volunteer ask sent to main chat 2026-12-02 ~10:30 UTC: kle posts
-    the drafted message in t.me/celoagenthackathons himself (bot is
-    not a member there; personal post reads better). Nigeria first.
+- Recruitment — kle 2026-12-02 ~10:30 UTC: volunteer search is MUSE's
+  job, kle does NOT post. Channel: Celo Telegram group
+  t.me/celoagenthackathons via NightShiftFilesBot.
+  * BLOCKED 10:32 UTC: bot is NOT a member of the group — sendMessage
+    returns 403. Bot cannot add itself. Reported to main chat within
+    1 min: kle to add @NightShiftFilesBot to the group (tap: group
+    info -> Add member). As soon as it is in, post the exact text
+    from docs/SUBMISSION.md "Volunteer recruitment" via the bot.
+  * Watcher ready: agent/watch-telegram.py polls getUpdates, dedups
+    by update_id (state in watch-state.json), prints only new
+    messages. Run it after posting; set a cron (every 15 min) to
+    check for volunteer DMs / group replies once the post is live.
+  * DM reply draft (send via bot when a volunteer DMs):
+    "Hi! Thanks for volunteering. Quick check: (1) which country are
+    you in — Nigeria, Indonesia or Brazil? (2) your Celo wallet
+    address for the payment (cNGN for Nigeria, IDRX for Indonesia,
+    wBRL for Brazil)? The task: review the RemitSentinel README
+    (https://github.com/ckk518314-png/remit-sentinel-celo) and try
+    the dashboard (https://ckk518314-png.github.io/remit-sentinel-celo/),
+    ~15 min, and tell me anything unclear or broken. Payment $1-2
+    in the local stablecoin on Celo mainnet, fully on-chain — I'll
+    send the CeloScan link once it's paid."
+  * On reply: verify the address (0x + 40 hex), fill payroll.json
+    with the real payee, run the live pay, then reply to the
+    volunteer with the CeloScan link and ask them to confirm receipt
+    + do the micro-task.
 - 2026-12-02 ~10:30 UTC faucet outcome: FaucetDrops CELO faucet is
   live (0.25 CELO, code PM2M4C) but drips ONLY to a connected wallet
   — no address field. Connecting the agent wallet would mean
