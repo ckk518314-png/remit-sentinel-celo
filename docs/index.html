@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RemitSentinel — Celo payroll agent</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; color: #1a1a1a; line-height: 1.6; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .tag { color: #555; margin-top: 0; }
+  .card { border: 1px solid #ddd; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+  .card h2 { font-size: 16px; margin: 0 0 8px; text-transform: uppercase; letter-spacing: .04em; color: #444; }
+  table { width: 100%; border-collapse: collapse; }
+  td { padding: 6px 0; border-bottom: 1px solid #eee; }
+  td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+  a { color: #0a7a3d; }
+  .mono { font-family: ui-monospace, monospace; font-size: 13px; word-break: break-all; }
+  .note { color: #666; font-size: 14px; }
+  .badge { display: inline-block; background: #e6f4ea; color: #137333; border-radius: 999px; padding: 2px 10px; font-size: 13px; }
+</style>
+</head>
+<body>
+<h1>RemitSentinel</h1>
+<p class="tag">Risk-gated payroll agent on Celo — firm Textile FX quotes, gated swaps, local-stablecoin payouts for freelancers.</p>
+<p><span class="badge">Celo Agents — Open for Business · Track 1: Stablecoin Corridors</span></p>
+
+<div class="card">
+  <h2>Agent wallet</h2>
+  <p class="mono"><a href="https://celoscan.io/address/0x658c2904BcA6875183F6Faa5ED5A25eE75331Afd">0x658c2904BcA6875183F6Faa5ED5A25eE75331Afd</a></p>
+  <p>ERC-8004 agent id: <strong>10206</strong> · <a href="https://celoscan.io/tx/0x51a73da441c709398c043a059a2c90b86f9dbd045c7872dea902a449652e5f86">registration tx</a></p>
+  <p>Attribution tag: <span class="mono">celo_859be15acd1c</span></p>
+</div>
+
+<div class="card">
+  <h2>Balances — snapshot 2026-12-02 10:30 CST</h2>
+  <table>
+    <tr><td>CELO (gas)</td><td>0.3286</td></tr>
+    <tr><td>USD₮ (funding)</td><td>1.417424</td></tr>
+    <tr><td>cNGN (payouts)</td><td>0 — first payout pending</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>Live funding run — 2026-12-02</h2>
+  <table>
+    <tr><td>25.0 CELO → 1.4162 cUSD (Ubeswap V2)</td><td><a href="https://celoscan.io/tx/0x94f6491afd2f80a3eff200cad331f971262a0e2e3f83a11d9cd5a01923be6384">swap tx</a></td></tr>
+    <tr><td>1.4162 cUSD → 1.417424 USD₮ (Uniswap V3)</td><td><a href="https://celoscan.io/tx/0x8f9712599bd20e0bcd6090a26fcb7108b44144c7b43063f6e98a69cca4d160cb">swap tx</a></td></tr>
+  </table>
+  <p class="note">Live Textile quote right now: 1 USD₮ → ~1,446 cNGN (fee 199 base units). The first real payout runs as soon as a volunteer payee is confirmed.</p>
+</div>
+
+<div class="card">
+  <h2>Receipts</h2>
+  <p class="note">No payouts yet — the first live payroll run (USD₮ → cNGN to a real volunteer payee) will appear here with its Textile RFQ id, swap tx and payout tx.</p>
+</div>
+
+<div class="card">
+  <h2>Links</h2>
+  <p><a href="https://github.com/ckk518314-png/remit-sentinel-celo">GitHub repo</a> · <a href="https://www.loops.house/agents-open-for-business">Loops — Agents Open for Business</a> · <a href="https://celoscan.io/address/0x658c2904BcA6875183F6Faa5ED5A25eE75331Afd">CeloScan (agent wallet)</a></p>
+  <p class="note">The agent itself runs as a CLI (<span class="mono">node index.js pay</span>) with a risk engine (payee allowlist, per-payee cap $5, daily budget $10, slippage guard 100bps, quote-expiry check). This page is a live snapshot of its on-chain state, regenerated after every run.</p>
+</div>
+</body>
+</html>
