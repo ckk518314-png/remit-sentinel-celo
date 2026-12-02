@@ -291,6 +291,8 @@
   * Reply sent via browser task f0025c56 (cloud, Telegram Web as
     @ckk518314): confirms Nigeria?, asks for Celo wallet address,
     explains ~$1 cNGN test payment + README/dashboard task (~15 min).
+    CONFIRMED sent 14:22 UTC (chat matched, exact text, outgoing
+    with checkmark). Waiting on his address.
     Payment prep verified 14:21 UTC: wallet CELO 0.3286, USDT
     1.417424; Textile quote live (1 USDT -> ~1445.07 cNGN, fee 199).
     Pay command: node index.js pay --batch ../payroll.json (from
