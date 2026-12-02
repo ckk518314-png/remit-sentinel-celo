@@ -134,4 +134,17 @@
   on-chain; (B) withdraw 2 USDT via Arbitrum (USDT0, fee 0.0023,
   min 2) then bridge to Celo. Awaiting kle's call on A vs B.
   gh device code B7E6-CD96 still polling, expires ~09:49 CST.
+- 2026-12-02 09:39 UTC: gh auth complete — logged in as ckk518314-png.
+  Repo created + pushed: https://github.com/ckk518314-png/remit-sentinel-celo
+  (public, commit d24bf00, .env verified NOT in repo). LOOPS_CODE
+  celo_259e5ad83d75 + REPO_SLUG set in agent/.env; `node index.js
+  status` confirms attribution code. Loops registration browser task
+  started (task c1ca40c1, cloud Env 1): sign in via Hotmail email OTP,
+  enroll with payout wallet = agent wallet 0x658c...31Afd, track
+  Stablecoin Corridors. Awaiting its result / OTP request.
+- 2026-12-02 09:41 UTC: kle picked route A. Chain watch set: hook
+  celo-agent-celo-arrival (polls Forno eth_getBalance every 120s,
+  dry-run verified silent at 0 balance, wakes once on arrival then
+  disables itself, reports to main chat). Balance checked 09:40: 0.
+  On arrival: swap CELO -> USDT on Celo, then live Textile run.
 - (append every live tx here with hash + CeloScan link)

@@ -32,11 +32,12 @@ function arg(flag, def = null) {
 }
 const has = (flag) => process.argv.includes(flag);
 
-// The Loops-assigned code must be the repo-derived one; fail fast if
-// the registration and the repo disagree — a stale code tags txs that
-// credit nobody.
+// The Loops-assigned code is authoritative: the site issues a
+// per-project code at enrollment (SITE_LOOPS_CODE), which wins over
+// the repo-derived guess. Fail fast if the registration and the repo
+// disagree — a stale code tags txs that credit nobody.
 function checkAttribution() {
-  return checkAttributionCode(process.env.LOOPS_CODE, process.env.REPO_SLUG);
+  return checkAttributionCode(process.env.LOOPS_CODE, process.env.REPO_SLUG, process.env.SITE_LOOPS_CODE);
 }
 
 const cmd = process.argv[2];
