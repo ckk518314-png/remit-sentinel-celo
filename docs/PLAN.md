@@ -224,6 +224,20 @@
     info -> Add member). As soon as it is in, post the exact text
     from docs/SUBMISSION.md "Volunteer recruitment" via the bot.
     Re-tried 10:35 UTC — still 403, bot not yet added.
+  * 11:43 UTC: kle is in the right group (Agents Open for Business,
+    578 members). He was adding the bot; 40s polling loop started.
+    11:46 UTC: verified NOT in — getUpdates shows no add event and
+    a fresh send still 403. kle's @-mention does not add a bot.
+  * PLAN B 11:47 UTC: bot CANNOT be added at all — adding a member
+    fails in this group (probably only admins can invite, or member
+    invites restricted). Bot route abandoned. kle posts the
+    recruitment message HIMSELF in the group (final English text
+    sent to main chat 11:47 UTC). Volunteers DM kle @ckk518314
+    directly; kle forwards the username + country + wallet address
+    to Muse. 40s polling loop killed (SIGTERM, verified dead in
+    process.list — it ran ~4 attempts, all 403, never posted);
+    celo-volunteer-watch cron REMOVED (its auto-post branch would
+    have risked a duplicate post).
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
