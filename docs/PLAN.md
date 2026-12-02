@@ -223,6 +223,13 @@
     1 min: kle to add @NightShiftFilesBot to the group (tap: group
     info -> Add member). As soon as it is in, post the exact text
     from docs/SUBMISSION.md "Volunteer recruitment" via the bot.
+    Re-tried 10:35 UTC — still 403, bot not yet added.
+  * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
+    volunteer is found, run it directly, no further approval. $1
+    comes from the AGENT wallet (1.417 USDT in it), via agent +
+    Textile flow paying cNGN to the volunteer — NOT from kle's own
+    wallet. After the run, report to main chat: who the volunteer
+    is, tx hash, screenshot.
   * Watcher ready: agent/watch-telegram.py polls getUpdates, dedups
     by update_id (state in watch-state.json), prints only new
     messages. Run it after posting; set a cron (every 15 min) to
