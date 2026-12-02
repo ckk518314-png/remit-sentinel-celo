@@ -32,11 +32,11 @@
 </div>
 
 <div class="card">
-  <h2>Balances — snapshot 2026-12-02 10:30 CST</h2>
+  <h2>Balances — snapshot 2026-12-02 15:25 CST</h2>
   <table>
-    <tr><td>CELO (gas)</td><td>0.3286</td></tr>
-    <tr><td>USD₮ (funding)</td><td>1.417424</td></tr>
-    <tr><td>cNGN (payouts)</td><td>0 — first payout pending</td></tr>
+    <tr><td>CELO (gas)</td><td>0.2382</td></tr>
+    <tr><td>USD₮ (funding)</td><td>0.417424</td></tr>
+    <tr><td>cNGN (payouts)</td><td>0 — paid out in full (see receipt)</td></tr>
   </table>
 </div>
 
@@ -46,12 +46,20 @@
     <tr><td>25.0 CELO → 1.4162 cUSD (Ubeswap V2)</td><td><a href="https://celoscan.io/tx/0x94f6491afd2f80a3eff200cad331f971262a0e2e3f83a11d9cd5a01923be6384">swap tx</a></td></tr>
     <tr><td>1.4162 cUSD → 1.417424 USD₮ (Uniswap V3)</td><td><a href="https://celoscan.io/tx/0x8f9712599bd20e0bcd6090a26fcb7108b44144c7b43063f6e98a69cca4d160cb">swap tx</a></td></tr>
   </table>
-  <p class="note">Live Textile quote right now: 1 USD₮ → ~1,446 cNGN (fee 199 base units). The first real payout runs as soon as a volunteer payee is confirmed.</p>
+  <p class="note">First real payout done 2026-12-02 15:24 CST — 1 USD₮ → 1,442.23 cNGN to a volunteer payee in Nigeria (see receipt below). Live Textile quote right now: 1 USD₮ → ~1,442 cNGN (fee 199 base units).</p>
 </div>
 
 <div class="card">
   <h2>Receipts</h2>
-  <p class="note">No payouts yet — the first live payroll run (USD₮ → cNGN to a real volunteer payee) will appear here with its Textile RFQ id, swap tx and payout tx.</p>
+  <p><strong>2026-12-02 15:24 CST — Micheal I Sivan Ai (Nigeria)</strong><br>
+  1 USD₮ → <strong>1,442.23146 cNGN</strong> · Textile RFQ <span class="mono">rfq_SBfsnlPJRSNBoYiD</span> · firm rate 1,442.23146 cNGN/USD₮ · fee 199</p>
+  <table>
+    <tr><td>Payee</td><td class="mono"><a href="https://celoscan.io/address/0x2f5B36946E3F2c8107603b3a1557793Fa7F47689">0x2f5B…7689</a></td></tr>
+    <tr><td>Approval tx (block 84295514)</td><td><a href="https://celoscan.io/tx/0x33a7834fbfd3c01193718b5bcd5f5a86c994dd4ed7ea5fd938aaac7316735742">0x33a7…5742</a></td></tr>
+    <tr><td>Swap tx (block 84295520)</td><td><a href="https://celoscan.io/tx/0xde2a53527aee17c92ed4c8b87d4210d1c93a0878d0c4f0d9792abbcde687f156">0xde2a…f156</a></td></tr>
+    <tr><td>Payout tx (block 84295527)</td><td><a href="https://celoscan.io/tx/0x63cc05e9d3d524cfe8f68b72ef56559643c467281b3d84b9bce7908218fb664d">0x63cc…664d</a></td></tr>
+  </table>
+  <p class="note">Payee's on-chain cNGN balance after payout: 1,442.23146 (verified on Forno). Job: review the RemitSentinel README + try the dashboard (~15 min). Full receipt JSON in the repo under <span class="mono">receipts/</span>.</p>
 </div>
 
 <div class="card">

@@ -312,6 +312,27 @@
     (kle pre-approved 10:36 UTC — no further approval needed), then
     report volunteer + tx hashes + screenshot to main chat.
   * 14:40 cron check: Micheal replied in DM 14:34 CST — "when do you want us to start" / "am a nigerian". Country confirmed Nigeria; wallet address still not sent. Group quiet (581 members, no replies/reactions to 11:48 post or 13:10 follow-up). Reported to main chat; seen-state updated. Still waiting on his address before the $1 pay can run.
+  * LIVE PAY DONE 15:24 UTC: Micheal sent his address 15:09 UTC
+    (0x2f5B36946E3F2c8107603b3a1557793Fa7F47689, validated 0x+40hex).
+    payroll.json filled (Micheal, $1, cNGN). Dry run passed (RFQ
+    rfq_42ZS_IHiGuEpflTY, firm 1443.02) but the dry run COMMITTED the
+    1 USDT on Textile's side — the real run then failed 400
+    insufficient_funds (available 1417424, committed 1000000,
+    reservedUntil 07:23:26Z). LESSON: never dry-run right before the
+    real pay with a $1 wallet; the commitment holds ~3 min. Waited
+    185s, re-ran: SUCCESS. RFQ rfq_SBfsnlPJRSNBoYiD, firm rate
+    1442.23146, fee 199. Txs (all status 1): approval
+    0x33a7834fbfd3c01193718b5bcd5f5a86c994dd4ed7ea5fd938aaac7316735742
+    (block 84295514), swap
+    0xde2a53527aee17c92ed4c8b87d4210d1c93a0878d0c4f0d9792abbcde687f156
+    (block 84295520), payout
+    0x63cc05e9d3d524cfe8f68b72ef56559643c467281b3d84b9bce7908218fb664d
+    (block 84295527). Micheal's on-chain cNGN balance verified
+    1442.23146 (Forno). Agent USDT now 0.417424, CELO 0.2382.
+    Receipt: receipts/1796196288883-Micheal-I-Sivan-Ai.json.
+    docs/index.html regenerated with the receipt + new balances,
+    pushed. CeloScan would not load in the headless browser (60s
+    timeout x2); screenshot is of the demo page instead.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +

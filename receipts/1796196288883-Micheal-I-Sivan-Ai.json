@@ -1,0 +1,21 @@
+{
+  "payee": "Micheal I Sivan Ai",
+  "address": "0x2f5B36946E3F2c8107603b3a1557793Fa7F47689",
+  "job": "Celo Agents hackathon volunteer — review RemitSentinel README + try dashboard, ~15 min",
+  "corridor": "cNGN",
+  "amountUsd": 1,
+  "rfqId": "rfq_SBfsnlPJRSNBoYiD",
+  "indicativeRate": 1442.23146,
+  "firmRate": 1442.23146,
+  "takerPays": "1000000",
+  "expectedBuy": "1442231460",
+  "feeAmount": "199",
+  "dryRun": false,
+  "txs": {
+    "approval": "0x33a7834fbfd3c01193718b5bcd5f5a86c994dd4ed7ea5fd938aaac7316735742",
+    "swap": "0xde2a53527aee17c92ed4c8b87d4210d1c93a0878d0c4f0d9792abbcde687f156",
+    "payout": "0x63cc05e9d3d524cfe8f68b72ef56559643c467281b3d84b9bce7908218fb664d"
+  },
+  "paidAmount": 1442.23146,
+  "paidSymbol": "cNGN"
+}
