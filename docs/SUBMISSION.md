@@ -28,21 +28,24 @@ Track 1 — Stablecoin Corridors (Textile FX). Primary corridor USDT → cNGN.
   (`@celo/attribution-tags`, code derived from the repo slug) and the
   agent's ERC-8004 identity.
 
-## Real user, real job (fill in after the live run)
+## Real user, real job (live run 2026-12-02 15:24 CST)
 
-- Payee: <name / Telegram handle>, <country>
-- Job done: <micro-task, e.g. reviewed the agent README + tested the
-  dashboard and reported bugs>
-- Paid: <amount> <local stablecoin> (<~$X>), tx <CeloScan link>
-- Conversion: <amount> USD₮ → <amount> <local>, Textile RFQ <id>,
-  swap tx <CeloScan link>
-- ERC-8004 agent id: <id>, registration tx <CeloScan link>
+- Payee: Micheal I Sivan Ai, Nigeria (Telegram @ckk518314 DM)
+- Job done: reviewed the agent README + tested the dashboard (~15 min)
+- Paid: 1,442.23146 cNGN (~$1), payout tx https://celoscan.io/tx/0x63cc05e9d3d524cfe8f68b72ef56559643c467281b3d84b9bce7908218fb664d (block 84295527)
+- Conversion: 1 USD₮ → 1,442.23146 cNGN, Textile RFQ rfq_SBfsnlPJRSNBoYiD (firm rate 1442.23146, fee 199), swap tx https://celoscan.io/tx/0xde2a53527aee17c92ed4c8b87d4210d1c93a0878d0c4f0d9792abbcde687f156 (block 84295520, attribution tag celo_859be15acd1c in calldata, verified on-chain)
+- ERC-8004 agent id: 10206, registration tx https://celoscan.io/tx/0x51a73da441c709398c043a059a2c90b86f9dbd045c7872dea902a449652e5f86
 
-## Links (fill in)
+## Links
 
-- Repo: https://github.com/<owner>/remit-sentinel-celo
-- Demo video: <link>
-- CeloScan (agent wallet): https://celoscan.io/address/<agent>
+- Repo: https://github.com/ckk518314-png/remit-sentinel-celo
+- Demo video: https://github.com/ckk518314-png/remit-sentinel-celo/releases/download/celo-demo-20261202/remitsentinel-demo-final.mp4 (64s)
+- Demo page: https://ckk518314-png.github.io/remit-sentinel-celo/
+- CeloScan (agent wallet): https://celoscan.io/address/0x658c2904BcA6875183F6Faa5ED5A25eE75331Afd
+
+## Submission status
+
+- SUBMITTED 2026-12-02 20:52 CST, Loops submission ID c5ac712c… (truncated as shown). Track 1 Stablecoin Corridors. Winners announced 2026-12-11.
 
 ## Volunteer recruitment (post in t.me/celoagenthackathons AFTER the
 ## agent is proven on preview/dry-run — do not promise before it runs)

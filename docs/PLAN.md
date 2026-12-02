@@ -405,6 +405,23 @@
     now ENABLED, no validation errors. Submit instruction sent to
     the same window: Team (solo: Keke Chen / Hotmail) -> Review
     (verify every value) -> Submit, report confirmation.
+  * SUBMITTED 20:52 UTC: Team step skipped (solo, optional). Review
+    showed tag + agent wallet matching; all four tracks were
+    UNSELECTED on arrival — the task selected "Stablecoin Corridors
+    | Textile FX · $2,000" before submitting. Confirmation modal
+    ("评分基于 Celo 主网", tag + wallet match, "ERC-8004 identity —
+    Found for this wallet") -> Submit -> page now "编辑提交",
+    "已提交。提交 ID c5ac712c…" (truncated, full ID not shown
+    anywhere). Preview page now shows RemitSentinel (title, tagline,
+    description, 2 screenshots, repo/demo/video/founder X links).
+    Window a91d1841 closed.
+  * TAG VERIFIED ON-CHAIN 20:52 UTC (independent check, Forno):
+    swap tx 0xde2a53…f156 calldata ends with the ASCII tag
+    "celo_859be15acd1c" (hex 63656c6f5f383539626531356163643163).
+    Loops' "链上尚未发现标签" is just their indexer not having
+    picked it up yet — the evidence is real. Winners announced
+    2026-12-11. Remaining optional: Prezenti Grants Frontier
+    application by 2026-12-29.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
