@@ -1,0 +1,1 @@
+{"limits":{"maxDailyUsd":10,"maxPerPayeeUsd":5,"maxSlippageBps":100,"minQuoteTtlMs":10000},"payees":[{"address":"0x0000000000000000000000000000000000000000","amountUsd":1,"corridor":"cNGN","job":"template — replace with a real volunteer and a real micro-task","name":"TEMPLATE-DO-NOT-PAY"}]}
