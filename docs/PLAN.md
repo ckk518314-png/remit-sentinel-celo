@@ -280,6 +280,24 @@
     only, no message). Global search for "RemitSentinel" returns
     only the 11:48 post. NO new DMs since 11:48. Baseline recorded
     in agent/volunteer-seen.json. Reported to main chat 12:18 UTC.
+  * 12:37 cron run: still nothing (no replies, no DMs). Seen-state
+    updated (last_check 12:40). Stayed silent per the job's rules.
+  * VOLUNTEER FOUND 14:07 UTC: Micheal I Sivan Ai, Telegram user id
+    8756506224, DM https://web.telegram.org/a/#8756506224. Message:
+    "you doing the cNGN test and how do you wanto to do the test".
+    Country not stated; profile shows Nigerian flag / Nigerian
+    phone; 00:29 posted in the group verifying his own agent.
+    Most likely Nigeria. Wallet address NOT yet given.
+  * Reply sent via browser task f0025c56 (cloud, Telegram Web as
+    @ckk518314): confirms Nigeria?, asks for Celo wallet address,
+    explains ~$1 cNGN test payment + README/dashboard task (~15 min).
+    Payment prep verified 14:21 UTC: wallet CELO 0.3286, USDT
+    1.417424; Textile quote live (1 USDT -> ~1445.07 cNGN, fee 199).
+    Pay command: node index.js pay --batch ../payroll.json (from
+    agent/). When the address arrives: fill payroll.json (real
+    payee, amountUsd 1, corridor cNGN, real job text), run the pay
+    (kle pre-approved 10:36 UTC — no further approval needed), then
+    report volunteer + tx hashes + screenshot to main chat.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
