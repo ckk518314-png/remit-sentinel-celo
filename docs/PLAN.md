@@ -147,4 +147,39 @@
   dry-run verified silent at 0 balance, wakes once on arrival then
   disables itself, reports to main chat). Balance checked 09:40: 0.
   On arrival: swap CELO -> USDT on Celo, then live Textile run.
+- 2026-12-02 09:43 UTC: Loops account created (Keke Chen,
+  kle518314@hotmail.com, email OTP fetched from Hotmail by Muse),
+  enrollment done. SITE-ISSUED code celo_859be15acd1c differs from
+  repo-derived celo_259e5ad83d75 (no SHA-256 candidate matched —
+  slug/URL/name/account/email all tried). Site code is authoritative:
+  agent/.env now LOOPS_CODE=SITE_LOOPS_CODE=celo_859be15acd1c,
+  CLI guard updated, tests 11/11, pushed as 3885bb9. Logo generated
+  (gold shield + checkmark) and granted to the submission browser
+  task; submission form Step 1 of 4 in progress.
+- 2026-12-02 09:46 UTC: submission blocked on Logo upload — cloud
+  browser has no upload action / no native file picker. Retried with
+  instruction to set the file input's files directly (PNG first,
+  webp fallback). Logo files also copied to Go 3 Desktop as fallback
+  (remit-sentinel-logo.png + .webp) for a Go 3 Thorium upload if the
+  cloud route fails. Step 1 values intact, signed in as Keke Chen.
+- 2026-12-02 09:50 UTC: submission PAUSED at Step 2 (not submitted).
+  Step 1 done; Step 2 filled: repo, wallets, contacts (Telegram
+  @ckk518314 verified 2026-11-16, user id 5710505412), region China,
+  site code celo_859be15acd1c, track details, founder X
+  https://x.com/suncoke2026. Missing (all need the live run):
+  real screenshot, live app URL, demo video, ERC-8004 ID; follows
+  @Celo/@CeloDevs NOT claimed (unverified). Faucet claim browser task
+  started (task 859bd388, app.faucetdrops.io, CELO code PM2M4C) to
+  fund registration gas early. Accounts registry updated (Loops +
+  Telegram).
+- 2026-12-02 09:51 UTC: submission browser task ended (paused, NOT
+  submitted, nothing paid). Step 1 verified complete (logo PNG
+  uploaded, name/tagline/description as briefed). Step 2 filled and
+  verified: repo, agent + payout wallet 0x658c...31Afd, contacts incl.
+  Telegram @ckk518314, region China, site code celo_859be15acd1c,
+  named user, track details, founder X. Still missing: real
+  screenshot, live app URL, demo video, ERC-8004 ID, follows
+  unclaimed. Form left open on Step 2 in the cloud window (may close
+  after ~2h idle — all values are recorded here, resuming = re-fill).
+  Payout-wallet editability after submission still unknown.
 - (append every live tx here with hash + CeloScan link)

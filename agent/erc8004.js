@@ -41,12 +41,34 @@ export function identityContract(signerOrProvider) {
 }
 
 // Returns the agent IDs already owned by `address` (usually 0 or 1).
+// NOTE: this registry's tokenOfOwnerByIndex reverts (no enumerable
+// extension), so fall back to the known ID from .env, then to scanning
+// Transfer events to the owner over a bounded recent range.
 export async function ownedAgentIds(provider, address) {
   const reg = identityContract(provider);
   const bal = await reg.balanceOf(address);
-  const ids = [];
-  for (let i = 0n; i < bal; i++) ids.push(await reg.tokenOfOwnerByIndex(address, i));
-  return ids;
+  if (bal === 0n) return [];
+  const known = process.env.AGENT_ID ? BigInt(process.env.AGENT_ID) : null;
+  if (known !== null) {
+    try {
+      if ((await reg.ownerOf(known)).toLowerCase() === address.toLowerCase()) return [known];
+    } catch { /* fall through */ }
+  }
+  try {
+    const ids = [];
+    for (let i = 0n; i < bal; i++) ids.push(await reg.tokenOfOwnerByIndex(address, i));
+    return ids;
+  } catch {
+    const latest = await provider.getBlockNumber();
+    const transferSig = '0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef';
+    const logs = await provider.getLogs({
+      address: ERC8004_IDENTITY,
+      fromBlock: Math.max(0, latest - 5_000_000),
+      toBlock: 'latest',
+      topics: [transferSig, null, '0x000000000000000000000000' + address.slice(2).toLowerCase()],
+    });
+    return logs.map((l) => BigInt(l.topics[3]));
+  }
 }
 
 // Register once. Returns { agentId, txHash }.
