@@ -182,4 +182,32 @@
   unclaimed. Form left open on Step 2 in the cloud window (may close
   after ~2h idle — all values are recorded here, resuming = re-fill).
   Payout-wallet editability after submission still unknown.
+- 2026-12-02 ~10:00 UTC live funding run (all verified on-chain):
+  * 25.0 CELO arrived from OKX (09:52 UTC, ~$1.44).
+  * Swap 1 — 24.5 CELO -> 1.4162196936149642 cUSD, Ubeswap V2.
+    Approve 0xa82d0c6b2f25e62000d529b395950a8d5102233bca2de78066611e37273df1f3,
+    swap 0x94f6491afd2f80a3eff200cad331f971262a0e2e3f83a11d9cd5a01923be6384,
+    block 84276279. Lessons: deployed router has NO
+    swapExactCELOForTokens (token-only ABI); 0x471E… is the CeloToken
+    ERC20 whose balance mirrors native CELO — no wrap step, approve
+    + swapExactTokensForTokens. WCELO deposit() reverts (not a WETH).
+  * Swap 2 — 1.4162196936149642 cUSD -> 1.417424 USDT, Uniswap V3
+    fee=100 pool 0x5dC631aD6C26BEA1a59fBF2C2680CF3df43d249f.
+    Swap 0x8f9712599bd20e0bcd6090a26fcb7108b44144c7b43063f6e98a69cca4d160cb,
+    block 84277276. Lessons: Ubeswap V2 has NO cUSD-USDT pair;
+    Curve Tripool holds Portal USDT (wrong token for Textile);
+    SwapRouter02 exactInputSingle struct has NO deadline (7 fields)
+    — an 8-field encoding silently mis-decodes (amountIn becomes the
+    deadline value, minOut becomes amountIn) and reverts with no data;
+    verified on a Foundry mainnet fork before re-sending.
+  * ERC-8004 — agent id 10206, tx
+    0x51a73da441c709398c043a059a2c90b86f9dbd045c7872dea902a449652e5f86.
+    ownerOf(10206) + balanceOf(1) verified. Registry quirks:
+    agentURI() and tokenOfOwnerByIndex() both revert; ownedAgentIds
+    now falls back to AGENT_ID in .env + Transfer-event scan.
+  * Balances after: CELO 0.3286, USDT 1.417424 (above Textile $1 min).
+  * Tests still 11/11. All code pushed (commit 1e28bb4).
+- NEXT: recruit volunteer payee in Celo Telegram, fill payroll.json,
+  live Textile pay $1 USDT->cNGN, then screenshot / live URL / video
+  / resume Loops submission.
 - (append every live tx here with hash + CeloScan link)
