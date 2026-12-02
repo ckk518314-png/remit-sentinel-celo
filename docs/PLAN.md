@@ -263,6 +263,16 @@
     12:02 UTC (SIGTERM, verified dead; ~9 min, all 403, never
     posted). NOW: waiting on volunteer DMs to kle @ckk518314; kle
     forwards username + country + wallet address -> run $1 pay.
+  * 12:16 UTC: kle handed over the Telegram Web window (browser
+    already logged in). Side chat took over window
+    browser-task:c769c9ce (still alive, tab on the group) and sent
+    a read-only check: bot in group? recruitment post status? any
+    volunteer replies / new DMs since 11:48? Awaiting the handoff.
+    Watch cron celo-volunteer-dm-watch created (every 20 min, first
+    run ~12:37 CST): opens Telegram Web, checks group replies + new
+    DMs, reports new volunteer messages to main chat, never posts
+    or adds. Seen-state: agent/volunteer-seen.json. Remove the cron
+    once the volunteer is found and the $1 pay has run.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
