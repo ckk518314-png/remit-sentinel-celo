@@ -422,6 +422,14 @@
     picked it up yet — the evidence is real. Winners announced
     2026-12-11. Remaining optional: Prezenti Grants Frontier
     application by 2026-12-29.
+  * LOOK-BACK 21:05 UTC: tracked item updated (submitted, ID
+    c5ac712c…); one-off results check set for Fri 2026-12-11 18:00
+    CST (cron celo-results-check-dec11). Loops UI tag-check NOT
+    completed: two fresh browser windows hit the sign-in wall
+    (read-only run, no typing/clicking) — the tag is already proven
+    on-chain via Forno and both tx hashes are in the submission's
+    track-details field, so no action needed. Do not re-attempt
+    from a fresh window; the Dec 11 check can revisit it.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
