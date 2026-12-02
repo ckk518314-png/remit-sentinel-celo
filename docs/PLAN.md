@@ -293,6 +293,10 @@
     explains ~$1 cNGN test payment + README/dashboard task (~15 min).
     CONFIRMED sent 14:22 UTC (chat matched, exact text, outgoing
     with checkmark). Waiting on his address.
+  * 14:20 cron check: group 581 members (was 579); kle bumped the
+    recruitment post himself at 13:10 UTC; last activity "Lakshmil
+    joined" ~13:46. Post still 0 replies/reactions. Micheal's DM
+    recorded in volunteer-seen.json (volunteers_seen).
     Payment prep verified 14:21 UTC: wallet CELO 0.3286, USDT
     1.417424; Textile quote live (1 USDT -> ~1445.07 cNGN, fee 199).
     Pay command: node index.js pay --batch ../payroll.json (from
