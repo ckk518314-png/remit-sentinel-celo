@@ -353,6 +353,16 @@
     address -> pay -> on-chain verify -> confirmation delivered.
     Remaining for the submission: demo video + Loops step 2
     (deadline 2026-12-07 17:00 CST).
+  * SUBMIT SPRINT 20:40 UTC: kle said "尽快交" (submit ASAP).
+    Two tracks in parallel: (1) demo video in production (subagent
+    fdf42c68 — Playwright screen tour of the demo page incl. the
+    receipt, mp4, upload to Google Drive anyone-with-link);
+    (2) Loops form reopened (browser task a91d1841, report-only:
+    which step, every field + current value, what is required —
+    video URL? screenshot? ERC-8004 ID? X-follows wording? — and
+    whether @suncoke2026 follows @Celo/@CeloDevs if X logged in).
+    When the video link lands: fill + submit. X follows still
+    unverified — claim only if honestly done.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
