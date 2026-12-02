@@ -273,6 +273,13 @@
     DMs, reports new volunteer messages to main chat, never posts
     or adds. Seen-state: agent/volunteer-seen.json. Remove the cron
     once the volunteer is found and the $1 pay has run.
+  * 12:18 UTC read-only check (browser task, 1 min): bot NOT in
+    group (579 members, 36 online; still addable). Recruitment post
+    still there (11:48, kle's), ZERO replies, ZERO reactions.
+    Only activity after it: "Rohan joined the group" 12:02 (join
+    only, no message). Global search for "RemitSentinel" returns
+    only the 11:48 post. NO new DMs since 11:48. Baseline recorded
+    in agent/volunteer-seen.json. Reported to main chat 12:18 UTC.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
