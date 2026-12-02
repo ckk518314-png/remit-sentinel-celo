@@ -386,6 +386,12 @@
     (05198928): check logged-in account is @suncoke2026, then
     follow @Celo + @CeloDevs if needed. Submit once follows are
     verified.
+  * X FOLLOWS DONE 20:49 UTC: Windows D Chrome confirmed logged in
+    as @suncoke2026 (display name kkc, green check). Both @Celo and
+    @CeloDevs were NOT followed before; both followed just now
+    (buttons now "正在关注"). No posts/likes/replies. The FOLLOW
+    field can now be honestly completed. Waiting on the Loops fill
+    report, then submit.
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
