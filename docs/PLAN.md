@@ -210,4 +210,12 @@
 - NEXT: recruit volunteer payee in Celo Telegram, fill payroll.json,
   live Textile pay $1 USDT->cNGN, then screenshot / live URL / video
   / resume Loops submission.
+  * Live URL plan: dashboard is a plain Node http server (port 3101,
+    read-only, no keys) — deploy as a STATIC snapshot page on GitHub
+    Pages from the repo (balances + receipts + CeloScan links,
+    regenerated after the live run), same pattern as skyline-clutch.
+    Do this after the live run so the page shows the real receipt.
+  * Volunteer ask sent to main chat 2026-12-02 ~10:30 UTC: kle posts
+    the drafted message in t.me/celoagenthackathons himself (bot is
+    not a member there; personal post reads better). Nigeria first.
 - (append every live tx here with hash + CeloScan link)
