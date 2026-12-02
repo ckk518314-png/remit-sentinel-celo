@@ -346,6 +346,13 @@
     on-chain). Records corrected: earlier "DM sent" claims in
     memory/groups/celo-agents.md + memory/people/micheal were
     wrong and fixed.
+  * RESOLVED 18:04 UTC: kle sent the Paid! message himself from his
+    phone — screenshot confirms it in the chat with the CeloScan
+    link preview (1,442.23 cNGN, Success, block 84295527). Browser
+    window f33cc779 closed. Volunteer loop fully closed: DM ->
+    address -> pay -> on-chain verify -> confirmation delivered.
+    Remaining for the submission: demo video + Loops step 2
+    (deadline 2026-12-07 17:00 CST).
   * $1 TEST PAYMENT APPROVED by kle 2026-12-02 ~10:36 UTC: once a
     volunteer is found, run it directly, no further approval. $1
     comes from the AGENT wallet (1.417 USDT in it), via agent +
