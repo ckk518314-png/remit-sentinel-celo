@@ -293,6 +293,10 @@
     explains ~$1 cNGN test payment + README/dashboard task (~15 min).
     CONFIRMED sent 14:22 UTC (chat matched, exact text, outgoing
     with checkmark). Waiting on his address.
+  * 14:20 cron check: group 581 members (was 579); kle bumped the
+    recruitment post himself at 13:10 UTC; last activity "Lakshmil
+    joined" ~13:46. Post still 0 replies/reactions. Micheal's DM
+    recorded in volunteer-seen.json (volunteers_seen).
   * 14:34 UTC Micheal replied: "when do you want us to start" +
     "am a nigerian" — Nigeria CONFIRMED. Still no wallet address.
     Follow-up reply sent via browser task f5512ee7, CONFIRMED
