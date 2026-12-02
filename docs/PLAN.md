@@ -218,4 +218,16 @@
   * Volunteer ask sent to main chat 2026-12-02 ~10:30 UTC: kle posts
     the drafted message in t.me/celoagenthackathons himself (bot is
     not a member there; personal post reads better). Nigeria first.
+- 2026-12-02 ~10:30 UTC faucet outcome: FaucetDrops CELO faucet is
+  live (0.25 CELO, code PM2M4C) but drips ONLY to a connected wallet
+  — no address field. Connecting the agent wallet would mean
+  importing its key into MetaMask; 0.25 CELO is not needed (0.33 CELO
+  gas on hand). Task closed, no further action.
+- 2026-12-02 ~10:35 UTC: Textile quote re-verified healthy — 1 USDT
+  -> ~1445.96 cNGN (fee 199). Live run unblocked once a payee exists.
+- Live demo URL is LIVE: https://ckk518314-png.github.io/remit-sentinel-celo/
+  (GitHub Pages from /docs, build status "built", 200 verified).
+  Static snapshot page: balances, ERC-8004 10206, swap history,
+  Textile quote, receipts section (empty until first payout).
+  Regenerate after the live run so it shows the real receipt.
 - (append every live tx here with hash + CeloScan link)
