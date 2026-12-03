@@ -437,9 +437,11 @@
     20:52 via Forno) — the panel just hasn't picked it up, and it
     offers a paste-the-hash check. Three attempts to run that panel
     check failed (cloud browser x2, PC Chrome x1 — stuck in
-    read-only, could not log in to Loops). Awaiting kle's call:
-    run it now from the main chat with an interactive browser, or
-    leave it (on-chain evidence is real).
+    read-only, could not log in to Loops). kle chose 2026-12-03
+    21:56: run it now from the main chat — task handed to main
+    chat (use the iPhone in-app browser, log in as Keke Chen /
+    Hotmail with self-fetched OTP, paste swap tx
+    0xde2a53…f156 to verify). Awaiting the main chat's result.
   * PREZENTI — PRELIMINARY, UNVERIFIED 2026-12-03 20:52: private
     proactive check suggested not applying (pool nearly exhausted,
     Self verification required which we don't have, only one real
