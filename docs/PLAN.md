@@ -431,6 +431,22 @@
     2026-12-03. Consequence here: the optional Prezenti Grants
     Frontier application (due 12-29) must be fully rule-checked
     before any decision to apply.
+  * LOOPS PANEL ON-CHAIN CHECK — STILL OPEN 2026-12-03 20:52: the
+    Loops review page still shows "链上尚未发现标签" (tag not
+    found on-chain). The tag IS in the swap tx calldata (verified
+    20:52 via Forno) — the panel just hasn't picked it up, and it
+    offers a paste-the-hash check. Three attempts to run that panel
+    check failed (cloud browser x2, PC Chrome x1 — stuck in
+    read-only, could not log in to Loops). Awaiting kle's call:
+    run it now from the main chat with an interactive browser, or
+    leave it (on-chain evidence is real).
+  * PREZENTI — PRELIMINARY, UNVERIFIED 2026-12-03 20:52: private
+    proactive check suggested not applying (pool nearly exhausted,
+    Self verification required which we don't have, only one real
+    transaction). NOT verified against the official rules page and
+    NOT recorded earlier as claimed. Per kle's 2026-12-03 rule, do
+    a full rules read before deciding. Default: don't apply unless
+    the full check says otherwise.
   * LOOK-BACK 21:05 UTC: tracked item updated (submitted, ID
     c5ac712c…); one-off results check set for Fri 2026-12-11 18:00
     CST (cron celo-results-check-dec11). Loops UI tag-check NOT
