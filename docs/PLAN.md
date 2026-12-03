@@ -422,6 +422,15 @@
     picked it up yet — the evidence is real. Winners announced
     2026-12-11. Remaining optional: Prezenti Grants Frontier
     application by 2026-12-29.
+  * RULE 2026-12-03 (kle, main chat): every project — read ALL the
+    rules item by item before deciding to enter. Eligibility
+    (region, identity), submission requirements (lines, format,
+    evidence), deadline, prize payout conditions, violation
+    consequences. Not just prize + deadline. Applies to this
+    window's projects and all new ones. Confirmed to main chat
+    2026-12-03. Consequence here: the optional Prezenti Grants
+    Frontier application (due 12-29) must be fully rule-checked
+    before any decision to apply.
   * LOOK-BACK 21:05 UTC: tracked item updated (submitted, ID
     c5ac712c…); one-off results check set for Fri 2026-12-11 18:00
     CST (cron celo-results-check-dec11). Loops UI tag-check NOT
