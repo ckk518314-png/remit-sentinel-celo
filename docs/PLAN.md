@@ -464,6 +464,30 @@
     cannot check duration. Awaiting browser task 4170e2e8 (read-only
     form inspection) for the field's EXACT verbatim wording +
     current saved URL + editability, then decide on the extension.
+  * FORM PASS 2 (2026-12-05 16:20, browser task 4170e2e8, read-only):
+    Video URL helper text VERBATIM: "简短的功能演示视频（如
+    YouTube、Loom）。" — NO length mentioned, no must/should.
+    The 12-02 "a short video (2–3 minutes)" is NOT in the current
+    (Chinese) helper text — likely an English-locale wording from
+    12-02 (the form was in English then, Chinese now). Saved video
+    URL confirmed unchanged (GitHub release mp4). Form still
+    editable ("编辑提交", Save Changes available). Screenshots
+    helper is images-only, 2/4 filled. No deadline notice on the
+    form. CONCLUSION: no hard, enforceable duration requirement —
+    official rules say nothing, the form doesn't validate it. BUT
+    the form does state 2–3 min in English, so per kle's
+    "不要留尾巴" the video is being extended to ~2:30 to match the
+    stated format exactly (subagent 808d47c0, started 16:20): new
+    recording, same filename, --clobber replace in release
+    celo-demo-20261202 so the form URL is unchanged; verify the
+    download URL serves the new file before reporting.
+  * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
+    MEMORY.md): phone browser logged into Loops (Hotmail OTP
+    self-fetched), pasted the swap tx hash in the review-page
+    on-chain check — panel now shows "✓ 已在链上发现标签". The
+    "不要留尾巴" item is done. ERC-8004 identity row still shows
+    "尚未检查" — separate item, untouched; the identity itself is
+    real (10206, verified via ownerOf/balanceOf), no action needed.
   * LOOK-BACK 21:05 UTC: tracked item updated (submitted, ID
     c5ac712c…); one-off results check set for Fri 2026-12-11 18:00
     CST (cron celo-results-check-dec11). Loops UI tag-check NOT
