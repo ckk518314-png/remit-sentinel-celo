@@ -481,6 +481,22 @@
     recording, same filename, --clobber replace in release
     celo-demo-20261202 so the form URL is unchanged; verify the
     download URL serves the new file before reporting.
+  * VIDEO DONE 2026-12-05 16:33 (subagent 808d47c0): new video 150.000s
+    (2:30), 1280x800 H.264, 1,727,255 bytes — demo-page tour 0-112s
+    (wallet, ERC-8004 10206, balances, funding run, RECEIPTS) then
+    receipt JSON 112-150s (Micheal, 1 USDT → 1,442.23146 cNGN, RFQ +
+    3 tx hashes); frame-checked at 6 timestamps, all legible.
+    Loops preview page skipped (login redirect in headless);
+    receipt JSON shown via raw.githubusercontent view of the same
+    repo file (blob page JS stalls in this Chromium setup — same
+    content, verified). Release asset replaced with --clobber, URL
+    UNCHANGED, release description corrected 64s → 2:30; old 64s
+    backed up as remitsentinel-demo-64s.mp4.
+  * PASS 2 VERIFIED INDEPENDENTLY 2026-12-05 16:33 (own curl+ffprobe):
+    download URL HTTP 200, 1,727,255 bytes, h264 1280x800,
+    duration 150.000s — the link in the Loops form serves the new
+    2:30 video. No form edit needed. Video item closed, reported
+    to main chat.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
