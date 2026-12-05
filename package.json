@@ -1,0 +1,1 @@
+{"description":"Risk-gated payroll agent on Celo: pays freelancers in local stablecoins via Textile FX (Celo Agents Open for Business, Track 1)","license":"MIT","name":"remit-sentinel-celo","private":true,"scripts":{"build":"npm --prefix agent run build","start":"npm --prefix agent start","test":"npm --prefix agent test"},"type":"module","version":"0.1.0"}

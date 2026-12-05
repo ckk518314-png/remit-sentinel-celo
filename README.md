@@ -53,6 +53,15 @@ app.faucetdrops.io. Note the Textile mainnet minimum is **$1** of
 notional per swap — the 0.10 USD₮ faucet claim alone is not enough for
 a live conversion; the payroll wallet needs at least $1 USD₮.
 
+## Development
+
+```bash
+npm run build   # syntax-check every agent source + test file, verify demo page + README + payroll list exist
+npm test        # Node's built-in runner: risk engine, attribution tags, config, ERC-8004 (31 tests, 5 files)
+```
+
+CI runs the same two commands on every push to `main` (`.github/workflows/ci.yml`, Node 22).
+
 ## Layout
 
 - `agent/` — the agent (Node.js + ethers v6, zero framework)
