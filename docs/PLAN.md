@@ -449,6 +449,21 @@
     NOT recorded earlier as claimed. Per kle's 2026-12-03 rule, do
     a full rules read before deciding. Default: don't apply unless
     the full check says otherwise.
+  * VIDEO LENGTH CHECK (kle, 2026-12-05 16:19) — verify by 2026-12-07
+    17:00 CST whether Loops requires a 2-3 min demo video (form
+    says "2-3 min demo") — hard requirement or suggestion. If
+    required: extend the current 64s video to 2+ min and update the
+    Loops link. Double-check rule applies.
+  * RULES PASS 1 (2026-12-05 16:19, event page read in full): the
+    event Rules section, Track 1 Requirements, and the whole FAQ
+    contain ZERO mentions of "video" — no duration requirement
+    anywhere in the official rules. The "2-3 minutes" wording
+    exists only in the submission form's Video URL field helper
+    text (reported 2026-12-02). The form accepted the 64s video's
+    GitHub mp4 link with no validation error, and a URL field
+    cannot check duration. Awaiting browser task 4170e2e8 (read-only
+    form inspection) for the field's EXACT verbatim wording +
+    current saved URL + editability, then decide on the extension.
   * LOOK-BACK 21:05 UTC: tracked item updated (submitted, ID
     c5ac712c…); one-off results check set for Fri 2026-12-11 18:00
     CST (cron celo-results-check-dec11). Loops UI tag-check NOT
