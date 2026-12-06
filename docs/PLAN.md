@@ -512,6 +512,14 @@
     accounts stay as-is. Consequence here: NONE — the Loops
     account is bound to Hotmail and stays on Hotmail. Applies to
     any future new registration/login from this window.
+  * FULL LOGIN HANDOFF 2026-12-06 (kle, main chat; already in
+    MEMORY.md): registrations, logins, and auth codes are all
+    handled by Muse — kle doesn't log in to anything himself; he
+    only taps approve when a card pops up; tell him when it's done.
+    Combined with the Google-first rule above. Consequence here:
+    if the Loops session ever expires before results (12-11), I
+    re-login myself and self-fetch the Hotmail OTP; kle is only
+    bothered if an approval card appears.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
