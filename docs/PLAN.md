@@ -497,6 +497,14 @@
     duration 150.000s — the link in the Loops form serves the new
     2:30 video. No form edit needed. Video item closed, reported
     to main chat.
+  * DISCORD SWEEP 2026-12-06 11:59-13:22 (suncoke_, read-only, full
+    report ~/workspace/your_files/Discord-全盘点-2026-12-06.md):
+    DoraHacks 40 channels checked — nothing new for Celo.
+    #ask-us-questions latest 12-03 15:53 (DoraHacks reply re Even
+    Realities winners, not our 12-02 Sentinel HSK gas question);
+    #grant-hackathon latest 12-03 (newsletter); most channels
+    last active October or earlier. Submission stands (due 12-07
+    17:00, results 12-11). No action.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
