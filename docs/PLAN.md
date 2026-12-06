@@ -505,6 +505,13 @@
     #grant-hackathon latest 12-03 (newsletter); most channels
     last active October or earlier. Submission stands (due 12-07
     17:00, results 12-11). No action.
+  * LOGIN RULE CHANGE 2026-12-06 (kle, main chat; already in
+    MEMORY.md): new registrations/logins use Google login first
+    (ckk518314@gmail.com); Hotmail kle518314@hotmail.com is the
+    fallback only when Google login is unavailable. Already-bound
+    accounts stay as-is. Consequence here: NONE — the Loops
+    account is bound to Hotmail and stays on Hotmail. Applies to
+    any future new registration/login from this window.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
