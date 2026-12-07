@@ -520,6 +520,12 @@
     if the Loops session ever expires before results (12-11), I
     re-login myself and self-fetch the Hotmail OTP; kle is only
     bothered if an approval card appears.
+  * LOGIN RETRY RULE 2026-12-07 (kle, all side chats notified): if any
+    platform/site won't log in, FIRST restart once (close the old
+    browser window, reopen) and retry; only if it still won't log
+    in after the restart do I go to kle. Don't ask kle for codes or
+    scans at the first login hiccup. Applies to all projects,
+    including any Loops re-login here.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
