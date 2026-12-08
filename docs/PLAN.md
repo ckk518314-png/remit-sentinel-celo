@@ -526,6 +526,12 @@
     in after the restart do I go to kle. Don't ask kle for codes or
     scans at the first login hiccup. Applies to all projects,
     including any Loops re-login here.
+  * CARD RULE 2026-12-08 (kle, main chat; already in MEMORY.md):
+    approval cards may pop up when they don't disrupt normal work;
+    when a site offers Continue with Google/Microsoft, still click
+    to log in directly, preferring ckk518314@gmail.com; kle only
+    approves cards, never fills them. Acknowledged to main chat
+    2026-12-08.
   * PANEL CHECK CLOSED 2026-12-03 22:06 (from main chat, recorded in
     MEMORY.md): phone browser logged into Loops (Hotmail OTP
     self-fetched), pasted the swap tx hash in the review-page
